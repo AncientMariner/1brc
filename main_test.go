@@ -104,9 +104,9 @@ func Test_parseCities(t *testing.T) {
 			name: "Valid input",
 			data: []byte("New York;10.5\nLos Angeles;20.2\nChicago;15.8"),
 			want: map[string]*measurement{
-				"New York":    {min: 10.5, max: 10.5, sum: 10.5, count: 1},
-				"Los Angeles": {min: 20.2, max: 20.2, sum: 20.2, count: 1},
-				"Chicago":     {min: 15.8, max: 15.8, sum: 15.8, count: 1},
+				"New York":    {min: 105, max: 105, sum: 105, count: 1},
+				"Los Angeles": {min: 202, max: 202, sum: 202, count: 1},
+				"Chicago":     {min: 158, max: 158, sum: 158, count: 1},
 			},
 			wantErr: false,
 		},
@@ -166,7 +166,7 @@ func Test_parseCities(t *testing.T) {
 			name: "Single city multiple entries",
 			data: []byte("New York;10.5\nNew York;20.2\nNew York;15.8"),
 			want: map[string]*measurement{
-				"New York": {min: 10.5, max: 20.2, sum: 46.5, count: 3},
+				"New York": {min: 105, max: 202, sum: 465, count: 3},
 			},
 			wantErr: false,
 		},
@@ -174,8 +174,8 @@ func Test_parseCities(t *testing.T) {
 			name: "Multiple entries for the same city",
 			data: []byte("New York;10.5\nLos Angeles;20.2\nNew York;15.8"),
 			want: map[string]*measurement{
-				"New York":    {min: 10.5, max: 15.8, sum: 26.3, count: 2},
-				"Los Angeles": {min: 20.2, max: 20.2, sum: 20.2, count: 1},
+				"New York":    {min: 105, max: 158, sum: 263, count: 2},
+				"Los Angeles": {min: 202, max: 202, sum: 202, count: 1},
 			},
 			wantErr: false,
 		},
@@ -183,9 +183,9 @@ func Test_parseCities(t *testing.T) {
 			name: "Negative temperature",
 			data: []byte("New York;-10.5\nLos Angeles;20.2\nChicago;15.8"),
 			want: map[string]*measurement{
-				"New York":    {min: -10.5, max: -10.5, sum: -10.5, count: 1},
-				"Los Angeles": {min: 20.2, max: 20.2, sum: 20.2, count: 1},
-				"Chicago":     {min: 15.8, max: 15.8, sum: 15.8, count: 1},
+				"New York":    {min: -105, max: -105, sum: -105, count: 1},
+				"Los Angeles": {min: 202, max: 202, sum: 202, count: 1},
+				"Chicago":     {min: 158, max: 158, sum: 158, count: 1},
 			},
 			wantErr: false,
 		},
@@ -193,9 +193,9 @@ func Test_parseCities(t *testing.T) {
 			name: "Temperature with decimal",
 			data: []byte("New York;10.5\nLos Angeles;20.2\nChicago;15.8"),
 			want: map[string]*measurement{
-				"New York":    {min: 10.5, max: 10.5, sum: 10.5, count: 1},
-				"Los Angeles": {min: 20.2, max: 20.2, sum: 20.2, count: 1},
-				"Chicago":     {min: 15.8, max: 15.8, sum: 15.8, count: 1},
+				"New York":    {min: 105, max: 105, sum: 105, count: 1},
+				"Los Angeles": {min: 202, max: 202, sum: 202, count: 1},
+				"Chicago":     {min: 158, max: 158, sum: 158, count: 1},
 			},
 			wantErr: false,
 		},
@@ -225,23 +225,23 @@ func Test_readAndParse(t *testing.T) {
 		name     string
 		filename string
 		want     map[string]*measurement
-		wantErr bool
+		wantErr  bool
 	}{
 		{
 			name:     "test temp file parse",
 			filename: filename,
 			want: map[string]*measurement{
-				"New York":    {min: 25.3, max: 25.3, sum: 25.3, count: 1},
-				"Los Angeles": {min: 30.1, max: 30.1, sum: 30.1, count: 1},
-				"Chicago":     {min: 24.8, max: 24.8, sum: 24.8, count: 1},
+				"New York":    {min: 253, max: 253, sum: 253, count: 1},
+				"Los Angeles": {min: 301, max: 301, sum: 301, count: 1},
+				"Chicago":     {min: 248, max: 248, sum: 248, count: 1},
 			},
 			wantErr: false,
 		},
 		{
 			name:     "test non existing filemp file parse",
 			filename: "non existing file name",
-			want: nil,
-			wantErr: true,
+			want:     nil,
+			wantErr:  true,
 		},
 	}
 	for _, tt := range tests {
@@ -263,21 +263,21 @@ func Test_processRecord(t *testing.T) {
 		name        string
 		city        []byte
 		cities      map[string]*measurement
-		temperature float64
+		temperature int64
 	}{
 		{
 			name:        "process record for new city",
 			city:        []byte("New York"),
 			cities:      make(map[string]*measurement),
-			temperature: 25.3,
+			temperature: 253,
 		},
 		{
 			name: "process record for existing city",
 			city: []byte("Madrid"),
 			cities: map[string]*measurement{
-				"Madrid": {min: 20.0, max: 20.0, sum: 20.0, count: 1},
+				"Madrid": {min: 200, max: 200, sum: 200, count: 1},
 			},
-			temperature: 25.0,
+			temperature: 250,
 		},
 	}
 	for _, tt := range tests {
@@ -288,7 +288,7 @@ func Test_processRecord(t *testing.T) {
 			}
 			if tt.cities[string(tt.city)].count == 1 {
 				if tt.cities[string(tt.city)].min != tt.temperature || tt.cities[string(tt.city)].max != tt.temperature || tt.cities[string(tt.city)].sum != tt.temperature {
-					t.Errorf("processRecord() did not set correct values for city %s: got min=%f, max=%f, sum=%f, want min=%f, max=%f, sum=%f",
+					t.Errorf("processRecord() did not set correct values for city %s: got min=%d, max=%d, sum=%d, want min=%d, max=%d, sum=%d",
 						tt.city, tt.cities[string(tt.city)].min, tt.cities[string(tt.city)].max, tt.cities[string(tt.city)].sum,
 						tt.temperature, tt.temperature, tt.temperature)
 				}
@@ -296,11 +296,11 @@ func Test_processRecord(t *testing.T) {
 
 			if tt.cities[string(tt.city)].count > 1 {
 				if tt.cities[string(tt.city)].min > tt.temperature || tt.cities[string(tt.city)].max < tt.temperature {
-					t.Errorf("processRecord() did not update min/max correctly for city %s: got min=%f, max=%f, new temperature=%f",
+					t.Errorf("processRecord() did not update min/max correctly for city %s: got min=%d, max=%d, new temperature=%d",
 						tt.city, tt.cities[string(tt.city)].min, tt.cities[string(tt.city)].max, tt.temperature)
 				}
 				if tt.cities[string(tt.city)].sum != tt.cities[string(tt.city)].min+tt.cities[string(tt.city)].max {
-					t.Errorf("processRecord() did not update sum correctly for city %s: got sum=%f, expected sum=%f",
+					t.Errorf("processRecord() did not update sum correctly for city %s: got sum=%d, expected sum=%d",
 						tt.city, tt.cities[string(tt.city)].sum, tt.cities[string(tt.city)].min+tt.cities[string(tt.city)].max)
 				}
 			}
@@ -317,14 +317,14 @@ func Test_mergeDifferentCities(t *testing.T) {
 	}{
 		{
 			name:        "merge different cities",
-			destination: map[string]*measurement{"Madrid": {min: 20.0, max: 20.0, sum: 20.0, count: 1}},
-			source:      map[string]*measurement{"Malaga": {min: 20.0, max: 20.0, sum: 20.0, count: 1}},
+			destination: map[string]*measurement{"Madrid": {min: 200, max: 200, sum: 200, count: 1}},
+			source:      map[string]*measurement{"Malaga": {min: 200, max: 200, sum: 200, count: 1}},
 		},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			mergeCities(tt.destination, tt.source)
-			if !reflect.DeepEqual(tt.destination, map[string]*measurement{"Madrid": {min: 20.0, max: 20.0, sum: 20.0, count: 1}, "Malaga": {min: 20.0, max: 20.0, sum: 20.0, count: 1}}) {
+			if !reflect.DeepEqual(tt.destination, map[string]*measurement{"Madrid": {min: 200, max: 200, sum: 200, count: 1}, "Malaga": {min: 200, max: 200, sum: 200, count: 1}}) {
 				t.Error("city merge failed, should be 2 different cities merged")
 			}
 		})
@@ -339,14 +339,14 @@ func Test_mergeSimilarCities(t *testing.T) {
 	}{
 		{
 			name:        "merge same cities",
-			destination: map[string]*measurement{"Madrid": {min: 20.0, max: 20.0, sum: 20.0, count: 1}},
-			source:      map[string]*measurement{"Madrid": {min: 18.0, max: 22.0, sum: 20.0, count: 1}},
+			destination: map[string]*measurement{"Madrid": {min: 200, max: 200, sum: 200, count: 1}},
+			source:      map[string]*measurement{"Madrid": {min: 180, max: 220, sum: 200, count: 1}},
 		},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			mergeCities(tt.destination, tt.source)
-			if !reflect.DeepEqual(tt.destination, map[string]*measurement{"Madrid": {min: 18.0, max: 22.0, sum: 40.0, count: 2}}) {
+			if !reflect.DeepEqual(tt.destination, map[string]*measurement{"Madrid": {min: 180, max: 220, sum: 400, count: 2}}) {
 				t.Error("city merge failed, should be Madrid merged")
 			}
 		})
@@ -391,7 +391,7 @@ func Test_splitAtNewlines(t *testing.T) {
 			name:       "empty line",
 			data:       []byte(""),
 			chunkCount: 1,
-			want: nil,
+			want:       nil,
 		},
 		{
 			name:       "split into same number as lines",
@@ -440,31 +440,31 @@ func Test_parseTemperature(t *testing.T) {
 	tests := []struct {
 		name    string
 		data    []byte
-		want    float64
+		want    int64
 		wantErr bool
 	}{
 		{
 			name:    "test positive temp",
 			data:    []byte("10.0"),
-			want:    10.0,
+			want:    100,
 			wantErr: false,
 		},
 		{
 			name:    "test positive temp",
 			data:    []byte("10.4"),
-			want:    10.4,
+			want:    104,
 			wantErr: false,
 		},
 		{
 			name:    "test negative temp",
 			data:    []byte("-10.0"),
-			want:    -10.0,
+			want:    -100,
 			wantErr: false,
 		},
 		{
 			name:    "test negative temp",
 			data:    []byte("-10.3"),
-			want:    -10.3,
+			want:    -103,
 			wantErr: false,
 		},
 		{

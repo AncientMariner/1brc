@@ -13,8 +13,7 @@ import (
 )
 
 type measurement struct {
-	min, max, sum float64
-	count         int64
+	min, max, sum, count int64
 }
 
 type parseResult struct {
@@ -24,7 +23,7 @@ type parseResult struct {
 
 func main() {
 
-	filename := "weather_stations.csv"
+	filename := "weather_stations1000000.csv"
 	fileData, err := readAndParse(filename)
 	if err != nil {
 		log.Fatal(err)
@@ -33,7 +32,7 @@ func main() {
 
 	for _, city := range cityNames {
 		measurement := fileData[city]
-		fmt.Printf("City: %s, Min: %g, Max: %g, Avg: %g\n", city, measurement.min, measurement.max, roundTowardPositive(measurement.sum, (measurement.count)))
+		fmt.Printf("City: %s, Min: %.1f, Max: %.1f, Avg: %.1f\n", city, float64(measurement.min)/10, float64(measurement.max)/10, roundTowardPositive(float64(measurement.sum), measurement.count))
 	}
 }
 
@@ -223,7 +222,7 @@ func parseCities(data []byte) (map[string]*measurement, error) {
 	return cities, nil
 }
 
-func parseTemperature(data []byte) (float64, error) {
+func parseTemperature(data []byte) (int64, error) {
 	if len(data) < 3 {
 		return 0, fmt.Errorf("too short temperature")
 	}
@@ -259,10 +258,10 @@ func parseTemperature(data []byte) (float64, error) {
 		return 0, fmt.Errorf("out of range")
 	}
 
-	return float64(tenths) / 10, nil
+	return int64(tenths), nil
 }
 
-func processRecord(cityBytes []byte, cities map[string]*measurement, temperature float64) {
+func processRecord(cityBytes []byte, cities map[string]*measurement, temperature int64) {
 	entry, exists := cities[string(cityBytes)]
 	if !exists {
 		city := string(cityBytes)
