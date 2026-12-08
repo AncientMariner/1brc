@@ -17,20 +17,20 @@ Seoul;75.4
 London;12.8
 Bucharest;83.9
 A Coruña;-92.5
-Copenhagen;98.7
+Aachen;98.7
 Rome;96.5
 Andorra la Vella;90.4
 Jakarta;15.6
-Kinshasa;86.0
+Aarhus;86.0
 Oslo;20.5
 San Jose;66.4
 Pretoria;-86.3
 Madrid;-37.2
-A Coruña;-32.1
+Abbeville;-32.1
 Manila;97.0
 New Orleans;-97.4
-Taipei;17.8
-London;88.3
+Adelboden;17.8
+Agde;88.3
 Dubai;40.4
 San Francisco;16.7
 Yogyakarta;-71.7
@@ -41,7 +41,7 @@ Bern;82.2
 Warsaw;76.7
 Prague;-80.5
 Stockholm;25.9
-Cancun;-61.8
+Agen;-61.8
 Dublin;96.8
 Karachi;36.6
 Frankfurt;-68.9
@@ -53,29 +53,29 @@ Toronto;-32.7
 Cairo;-3.7
 Buenos Aires;-16.5
 Hamburg;70.1
-Delhi;-49.3
-Kobe;-39.7
+Agios Nikolaos;-49.3
+Agrigento;-39.7
 Detroit;76.7
 Montreal;54.8
 Birmingham;-50.3
 Philadelphia;13.1
-Yogyakarta;-53.4
-Prague;-97.0
+Agropoli;-53.4
+Aigues-Mortes;-97.0
 Shanghai;-71.3
 Kyiv;52.4
 Libreville;27.1
-Ho Chi Minh City;24.5
-Dublin;68.8
+Aix-en-Provence;24.5
+Aix-les-Bains;68.8
 San Diego;-1.6
-Manila;-71.7
-Baltimore;-8.4
+Ajaccio;-71.7
+Alanya;-8.4
 Georgetown;38.4
 Busan;-59.2
 Washington D.C.;75.7
 Dhaka;-5.7
-Kobe;-64.9
-Karachi;78.9
-Amman;-85.6
+Alaró;-64.9
+Albacete;78.9
+Albenga;-85.6
 Paramaribo;-8.3
 Vientiane;88.0
 Fukuoka;-69.5
@@ -91,78 +91,78 @@ Asmara;-14.1
 Bengaluru;-92.5
 Beijing;16.5
 Gothenburg;57.6
-Yogyakarta;-23.6
+Albi;-23.6
 Paris;-52.6
 Kuala Lumpur;73.9
 Brussels;63.7
 Amsterdam;29.6
 Havana;91.4
-Mumbai;-11.5
+Albufeira;-11.5
 Charlotte;-87.7
 Aleppo;44.3
-Kolkata;41.1
-Ho Chi Minh City;-68.4
-Prague;-37.5
+Alcudia;41.1
+Alessandria;-68.4
+Ålesund;-37.5
 Manchester;43.3
-Warsaw;12.9
-Dubai;88.1
+Algeciras;12.9
+Alghero;88.1
 Lyon;-86.0
-Porto;-61.2
+Alicante;-61.2
 Ottawa;27.8
-Amman;-47.8
+Alkmaar;-47.8
 Austin;-50.4
 Yerevan;-9.4
 Montevideo;-77.2
-Montevideo;47.6
+Alpbach;47.6
 Niamey;97.1
 Abu Dhabi;35.9
-Montevideo;-41.4
-Pretoria;75.6
+Alpe d'Huez;-41.4
+Alta Badia;75.6
 Milan;45.6
-Almaty;-59.7
-Almaty;60.5
+Altea;-59.7
+Amalfi;60.5
 Belgrade;8.7
 Split;65.4
-Pretoria;12.2
+Amersfoort;12.2
 Rotterdam;52.4
 Addis Ababa;31.0
 Gaborone;-57.3
-Vientiane;50.3
-Bengaluru;96.0
-Seoul;48.5
+Amiens;50.3
+Ancona;96.0
+Andalo;48.5
 Hong Kong;45.1
 Ajman;-15.7
 Maputo;-18.5
-Birmingham;-96.6
+Andermatt;-96.6
 Djibouti;-19.0
-Cairo;93.5
+Andratx;93.5
 Nicosia;-23.9
 Kampala;-1.0
 Antwerp;72.0
 Bilbao;62.5
-Hamburg;-78.2
+Andria;-78.2
 Cartagena;58.3
-Dublin;-7.6
+Angers;-7.6
 Glasgow;-54.8
 New York City;75.2
-Jakarta;2.2
+Angoulême;2.2
 Algiers;-21.2
-Mumbai;-44.9
-Bern;7.2
+Annecy;-44.9
+Antalya;7.2
 Denver;-66.8
 Mexico City;-61.9
 Berlin;58.3
 Cardiff;46.6
-Valencia;-73.2
-Busan;-98.2
-Bengaluru;-59.2
-Havana;10.4
+Antibes;-73.2
+Anzio;-98.2
+Aosta;-59.2
+Apeldoorn;10.4
 Zagreb;91.4
-Frankfurt;41.9
+Arcachon;41.9
 Doha;-54.0
-Recife;-5.0
-Bucharest;-88.6
-Bucharest;52.5
+Arenzano;-5.0
+Arezzo;-88.6
+Argostoli;52.5
 Chiang Mai;-18.5
 Cuiaba;90.4
 Hanoi;39.7
@@ -170,831 +170,831 @@ Vancouver;30.2
 Phoenix;-32.7
 Ljubljana;-15.6
 Caracas;-68.1
-San Jose;38.6
-Yogyakarta;22.7
-Jakarta;91.9
-Almaty;-89.4
+Arlberg;38.6
+Arles;22.7
+Armagh;91.9
+Arnhem;-89.4
 Luanda;-26.8
-Gaborone;-73.6
-Djibouti;-91.4
+Arosa;-73.6
+Arras;-91.4
 Agra;85.1
 Anchorage;36.2
-Osaka;-13.2
-Berlin;11.2
+Arrecife;-13.2
+Artà;11.2
 Zurich;-28.2
-Zurich;-27.1
+Ascoli Piceno;-27.1
 Budapest;-49.3
-Fukuoka;74.1
-Islamabad;35.1
-Budapest;-87.6
-Hanoi;-28.6
-Zagreb;-56.7
-Denver;20.9
+Ascona;74.1
+Asti;35.1
+Athlone;-87.6
+Augsburg;-28.6
+Auxerre;-56.7
+Aveiro;20.9
 Ankara;-59.9
-Amman;-94.9
+Avellino;-94.9
 Honolulu;-41.8
 Helsinki;-44.5
 Chicago;81.9
 Las Vegas;6.7
 Seattle;70.5
 Guangzhou;-15.4
-Yerevan;-40.7
+Avignon;-40.7
 Reykjavik;-27.8
-Mexico City;-77.0
+Avoriaz;-77.0
 Phnom Penh;-92.3
-Beijing;-6.5
-Amsterdam;-49.0
-Vienna;-94.3
+Axamer Lizum;-6.5
+Ayia Napa;-49.0
+Bad Gastein;-94.3
 Portland;91.4
-Montevideo;24.6
+Bad Hofgastein;24.6
 Naples;-54.3
-Aleppo;32.4
-Osaka;-11.9
+Baden;32.4
+Baiona;-11.9
 Krakow;-76.9
 Florence;23.8
-Hong Kong;-99.0
-Beijing;82.4
-Montreal;-61.1
+Bandol;-99.0
+Bar;82.4
+Bari;-61.1
 Freetown;53.5
-Doha;-67.7
-Lyon;-24.8
-Vientiane;-49.3
+Barletta;-67.7
+Bastia;-24.8
+Bath;-49.3
 Tunis;-51.1
-Hanoi;25.9
+Bayonne;25.9
 Abuja;11.3
-Atlanta;20.2
-Reykjavik;18.3
-Lyon;-79.8
-Portland;-50.7
-Abuja;-75.5
-Bilbao;-2.9
-Havana;-95.6
+Beaulieu-sur-Mer;20.2
+Beaune;18.3
+Belfast;-79.8
+Belfort;-50.7
+Bellinzona;-75.5
+Belluno;-2.9
+Benalmadena;-95.6
 Boston;-10.6
 Tel Aviv;-13.9
 Lagos;-10.3
-Delhi;75.4
-Milan;35.0
+Benevento;75.4
+Benicàssim;35.0
 Beirut;32.9
-Stockholm;-2.8
-Kampala;-57.8
+Benidorm;-2.8
+Bergamo;-57.8
 Santiago;73.8
-Honolulu;-17.9
-Havana;-31.0
-Beijing;4.8
+Bergen;-17.9
+Bergerac;-31.0
+Besançon;4.8
 Al Ain;-20.5
-Mumbai;-86.0
+Béziers;-86.0
 Rio de Janeiro;76.0
-Chennai;61.0
-Almaty;-85.6
-Tel Aviv;-33.3
-Honolulu;91.5
-Kuala Lumpur;10.0
-Tunis;98.4
-Algiers;52.7
-Washington D.C.;70.2
-Ajman;-89.4
+Biarritz;61.0
+Biel/Bienne;-85.6
+Bielefeld;-33.3
+Biella;91.5
+Blanes;10.0
+Bled;98.4
+Blois;52.7
+Bochum;70.2
+Bodrum;-89.4
 Nice;69.5
 Aberdeen;20.2
-Glasgow;-12.3
-Budapest;58.1
-Djibouti;-68.0
+Bologna;-12.3
+Bolzano;58.1
+Bonifacio;-68.0
 Lisbon;70.0
-Antwerp;-20.6
-Phnom Penh;-25.5
-Vienna;75.6
-Madrid;45.2
-Al Ain;92.3
+Bonn;-20.6
+Bordeaux;-25.5
+Bordighera;75.6
+Bormio;45.2
+Boulogne-sur-Mer;92.3
 Jerusalem;-46.4
 Calgary;-79.2
-Austin;86.1
+Bourges;86.1
 Cordoba;-26.0
 Venice;-68.9
-Lisbon;-9.7
+Bradford;-9.7
 Monrovia;18.8
-Santiago;-41.8
-Luanda;-42.3
+Braga;-41.8
+Braunschweig;-42.3
 Medellin;11.5
-Islamabad;-65.9
-Copenhagen;30.7
-Copenhagen;-44.2
-Zurich;26.1
-Addis Ababa;90.3
-Montreal;15.5
-Paris;-52.9
-Prague;-0.2
-Manila;-92.7
-Budapest;20.4
-Baltimore;48.8
-Cochabamba;14.7
-Copenhagen;59.7
+Breda;-65.9
+Bregenz;30.7
+Brela;-44.2
+Bremen;26.1
+Bremerhaven;90.3
+Brescia;15.5
+Brest;-52.9
+Briançon;-0.2
+Brighton;-92.7
+Brindisi;20.4
+Bristol;48.8
+Brixen;14.7
+Brixental;59.7
 Ahmedabad;42.1
-Manila;-97.7
+Brno;-97.7
 Jeddah;69.1
-Lyon;50.8
-Dubai;-81.6
-Frankfurt;20.8
+Bruges;50.8
+Budva;-81.6
+Burgas;20.8
 Brasilia;51.9
 Kathmandu;-16.5
-Islamabad;82.2
-Budapest;-87.1
+Cadaqués;82.2
+Cádiz;-87.1
 Lilongwe;52.0
-Paramaribo;35.9
+Caen;35.9
 Istanbul;2.1
-Kolkata;-31.1
+Cagliari;-31.1
 Lahore;36.0
-Abuja;96.3
-Dubai;58.3
-Montreal;86.7
+Cagnes-sur-Mer;96.3
+Cala Bona;58.3
+Cala d'Or;86.7
 Antananarivo;57.9
 Kigali;-6.9
-Hanoi;-44.1
-Paramaribo;84.4
+Cala Millor;-44.1
+Cala Ratjada;84.4
 Sucre;72.6
-Las Vegas;12.9
-Recife;-30.6
+Calais;12.9
+Calella;-30.6
 Bangkok;70.2
-Pretoria;-59.7
-Ottawa;-57.1
-Budapest;-68.8
+Calp;-59.7
+Caltanissetta;-57.1
+Calvi;-68.8
 Riga;-17.2
 Baghdad;-39.9
 Guadalajara;-35.0
-Manila;0.0
-Ajman;-69.8
-Denver;-1.5
-Bucharest;10.1
-Tehran;-77.0
-Bucharest;13.2
-Mumbai;79.0
-Zurich;52.1
-Jerusalem;60.7
-Berlin;73.1
-Dubai;-55.3
+Cambridge;0.0
+Cambrils;-69.8
+Campobasso;-1.5
+Can Pastilla;10.1
+Can Picafort;-77.0
+Canazei;13.2
+Cannes;79.0
+Canterbury;52.1
+Canyamel;60.7
+Capdepera;73.1
+Carbonia;-55.3
 Bratislava;70.2
-Hamburg;20.6
-Algiers;54.0
-Lyon;75.0
-Chicago;-19.2
-Bengaluru;89.3
-Libreville;3.1
-Lilongwe;-10.1
-Amsterdam;96.8
-Vienna;-14.8
-New York City;29.3
-Agra;-76.6
-Toronto;-92.1
-Gaborone;29.4
-Seoul;-13.6
-Boston;57.0
-Agra;49.0
-Caracas;-5.4
-Dakar;17.2
-Ho Chi Minh City;88.5
-Sarajevo;-39.0
-Osaka;-64.9
+Carcassonne;20.6
+Carlisle;54.0
+Carpi;75.0
+Carrara;-19.2
+Caserta;89.3
+Cassis;3.1
+Castellón de la Plana;-10.1
+Castelrotto;96.8
+Catania;-14.8
+Catanzaro;29.3
+Celle;-76.6
+Cervinia;-92.1
+Cesena;29.4
+Český Krumlov;-13.6
+Çeşme;57.0
+Cetinje;49.0
+Ceuta;-5.4
+Chamonix;17.2
+Chania;88.5
+Charleroi;-39.0
+Chartres;-64.9
 Tokyo;-98.8
-Doha;-81.4
-Hamburg;76.1
-Bilbao;20.1
-Yogyakarta;12.3
+Chelmsford;-81.4
+Chemnitz;76.1
+Cherbourg;20.1
+Chester;12.3
 Bamako;71.3
-Cardiff;15.1
-Busan;-53.9
-Aleppo;-87.9
+Chiavari;15.1
+Chichester;-53.9
+Chieti;-87.9
 Lima;66.0
-Conakry;74.4
-Copenhagen;56.7
-Stockholm;65.1
-Montevideo;-61.4
-Montevideo;52.0
-Valencia;12.5
-Dhaka;-39.8
-Philadelphia;72.5
-Phoenix;-41.6
-London;67.1
-Lagos;76.9
-Zagreb;54.4
+Chioggia;74.4
+Chios;56.7
+Chișinău;65.1
+Chur;-61.4
+Ciutadella de Menorca;52.0
+Civitavecchia;12.5
+Clermont-Ferrand;-39.8
+Coimbra;72.5
+Collioure;-41.6
+Colmar;67.1
+Cologne;76.9
+Como;54.4
 Orlando;13.6
-Warsaw;19.0
-Medellin;-60.5
-Washington D.C.;70.6
+Conil de la Frontera;19.0
+Corfu;-60.5
+Corinth;70.6
 Sao Paulo;29.6
-Oslo;0.9
-Madrid;37.6
-Ottawa;17.1
-Basel;3.4
-London;-99.6
-Hanoi;81.0
-Dhaka;-44.3
-Aleppo;75.7
-Washington D.C.;-47.3
-Riga;-2.1
+Cork;0.9
+Corralejo;37.6
+Cortina d'Ampezzo;17.1
+Cosenza;3.4
+Costa Adeje;-99.6
+Cottbus;81.0
+Courchevel;-44.3
+Courmayeur;75.7
+Coventry;-47.3
+Crans-Montana;-2.1
 Singapore;77.3
-Basel;52.4
-Dublin;-73.2
-Bangkok;61.8
-Hanoi;-21.0
-Guadalajara;75.2
-Amman;32.1
-San Jose;4.2
-Montevideo;17.2
-Jerusalem;-35.3
-Krakow;4.0
-Budapest;54.5
-Beijing;-42.4
-Mexico City;25.9
-Tokyo;63.5
-Stockholm;85.1
+Cremona;52.4
+Crotone;-73.2
+Cuenca;61.8
+Cuneo;-21.0
+Dachau;75.2
+Dachstein-West;32.1
+Darmstadt;4.2
+Daugavpils;17.2
+Davos;-35.3
+Deauville;4.0
+Delft;54.5
+Den Bosch;-42.4
+Denia;25.9
+Derby;63.5
+Derry;85.1
 Harare;-82.1
-Austin;-48.5
-Montreal;32.6
-Kinshasa;-65.1
-Abu Dhabi;-29.1
+Didim;-48.5
+Dieppe;32.6
+Dijon;-65.1
+Dolomiti Superski;-29.1
 Los Angeles;34.7
-Kyiv;-76.1
-Chiang Mai;69.2
-Birmingham;-2.0
-Reykjavik;0.6
-London;-79.3
-Yerevan;-94.0
+Dordrecht;-76.1
+Dorfgastein;69.2
+Dortmund;-2.0
+Dresden;0.6
+Dubrovnik;-79.3
+Duisburg;-94.0
 Brazzaville;-19.5
-Milan;59.6
+Dundalk;59.6
 Miami;95.6
 Tijuana;-10.3
-Abuja;52.3
-Baghdad;4.6
+Dundee;52.3
+Dunkirk;4.6
 Vilnius;-7.4
 Lome;15.7
-Brussels;3.4
-San Diego;-98.0
+Durham;3.4
+Düsseldorf;-98.0
 Edmonton;-2.7
-Venice;47.5
-Kinshasa;14.4
-Budapest;-17.5
-Kyiv;-52.9
+Eastbourne;47.5
+Eindhoven;14.4
+Elche;-17.5
+Ellmau;-52.9
 Alexandria;-37.5
-Bilbao;63.9
-Bangkok;97.7
-Almaty;-91.9
-Kigali;51.9
+Elm;63.9
+Empuriabrava;97.7
+Engelberg;-91.9
+Enna;51.9
 Colombo;83.4
-Edmonton;-29.7
-Asmara;36.6
+Enschede;-29.7
+Épinal;36.6
 Nagoya;-19.1
-Prague;3.6
-Hamburg;-30.4
-Paris;-69.4
-Birmingham;97.6
-Aleppo;-48.7
-Lima;64.9
-Seattle;-75.6
-Orlando;14.7
-Baghdad;-33.6
-Paramaribo;20.3
+Erfurt;3.6
+Erlangen;-30.4
+Esbjerg;-69.4
+Essen;97.6
+Estepona;-48.7
+Étretat;64.9
+Exeter;-75.6
+Èze;14.7
+Faenza;-33.6
+Famagusta;20.3
 Athens;12.9
-Hong Kong;-51.5
-Cochabamba;50.1
-Jakarta;-7.2
-Montevideo;-78.6
-Zurich;15.1
-Lilongwe;-11.1
+Fano;-51.5
+Faro;50.1
+Fermo;-7.2
+Ferrara;-78.6
+Fethiye;15.1
+Fieberbrunn;-11.1
 Barcelona;-55.3
-Kampala;-83.5
-Birmingham;-35.8
+Filzmoos;-83.5
+Finale Ligure;-35.8
 Hiroshima;-36.2
-Glasgow;7.2
-Chicago;-85.7
-Islamabad;80.6
-Denver;73.9
-Ajman;-16.2
-Abu Dhabi;90.8
-New Orleans;-74.4
-Bratislava;-67.1
+Fiumicino;7.2
+Flaine;-85.7
+Foggia;80.6
+Folgarida;73.9
+Forlì;-16.2
+Forte dei Marmi;90.8
+Frankfurt am Main;-74.4
+Freiburg;-67.1
 Quebec City;57.6
-Singapore;6.1
-Cairo;54.0
-Brussels;60.8
-Manila;73.2
-Winnipeg;51.5
-Sao Paulo;44.3
+Fribourg;6.1
+Frosinone;54.0
+Fuengirola;60.8
+Funchal;73.2
+Galtür;51.5
+Galway;44.3
 Sofia;16.8
-Edmonton;74.2
-Georgetown;85.6
-Portland;-57.7
-Seattle;-23.4
-Dakar;-46.8
-Islamabad;42.3
-Djibouti;-91.9
-Cardiff;68.2
-Tijuana;-8.6
-Bilbao;94.9
-Conakry;-16.6
-Lyon;49.9
+Gandia;74.2
+Gdansk;85.6
+Gdynia;-57.7
+Gelsenkirchen;-23.4
+Genoa;-46.8
+Ghent;42.3
+Gijón;-91.9
+Girona;68.2
+Gloucester;-8.6
+Gorizia;94.9
+Göttingen;-16.6
+Gouda;49.9
 Quito;-47.7
-Amman;-13.5
+Granada;-13.5
 Dallas;-13.9
-Seattle;-84.9
-Jakarta;-28.0
-Tijuana;67.8
-Orlando;34.2
-Dublin;61.6
-Rio de Janeiro;81.0
-Frankfurt;57.4
-Baltimore;-79.8
-Georgetown;-8.2
+Granville;-84.9
+Grasse;-28.0
+Graz;67.8
+Grenoble;34.2
+Grindelwald;61.6
+Groningen;81.0
+Grossarl;57.4
+Grosseto;-79.8
+Gstaad;-8.2
 Edinburgh;-13.7
-Vancouver;-1.6
+Guimarães;-1.6
 Riyadh;-33.6
-Kyiv;-1.1
-Manchester;69.6
-Sao Paulo;-13.2
-Cairo;-66.7
-Antwerp;-73.2
-Lilongwe;-26.8
-Tunis;26.0
-Dubai;31.4
-Cartagena;86.1
-Busan;28.0
-Lahore;-52.1
-Conakry;-46.3
-London;69.8
-Dhaka;83.6
-Antwerp;-78.2
-Abu Dhabi;-8.9
-Gaborone;-12.1
-Ljubljana;-19.1
-Denver;-19.0
-Cardiff;11.0
-Kigali;-21.6
+Haarlem;-1.1
+Halle;69.6
+Hannover;-13.2
+Hasselt;-66.7
+Hastings;-73.2
+Heidelberg;-26.8
+Heilbronn;26.0
+Heiligenblut;31.4
+Heraklion;86.1
+Herceg Novi;28.0
+Hereford;-52.1
+Hinterglemm;-46.3
+Hinterstoder;69.8
+Hintertux;83.6
+Hochkönig;-78.2
+Honfleur;-8.9
+Horsens;-12.1
+Hvar;-19.1
+Hyères;-19.0
+Ibiza Town;11.0
+Imola;-21.6
 Seville;-89.2
-Almaty;10.3
-Brazzaville;-96.9
-Addis Ababa;-33.7
-Boston;41.4
-Maputo;-18.3
-Warsaw;36.9
+Imperia;10.3
+Inca;-96.9
+Ingolstadt;-33.7
+Innsbruck;41.4
+Interlaken;-18.3
+Inverness;36.9
 Banjul;46.3
-Chennai;60.9
-Singapore;-6.9
-Tokyo;-12.6
-Guangzhou;75.7
+Ioannina;60.9
+Ischgl;-6.9
+Isernia;-12.6
+İzmir;75.7
 Munich;-35.6
-Nice;24.8
-Dhaka;94.5
-Montreal;-18.8
-Sarajevo;-33.6
-Vienna;-10.7
-Winnipeg;-37.7
-Dakar;-36.3
-A Coruña;-84.5
-Split;-52.7
-Dublin;89.3
-Cancun;65.1
-Hamburg;-20.2
-Kuala Lumpur;-51.7
-Ankara;-93.3
-San Jose;20.0
-Detroit;40.0
-Barcelona;-53.2
-Amman;50.4
-Almaty;35.9
-Phnom Penh;12.6
+Izola;24.8
+Jena;94.5
+Jerez de la Frontera;-18.8
+Juan-les-Pins;-33.6
+Jungfrau;-10.7
+Jūrmala;-37.7
+Kaiserslautern;-36.3
+Kalamata;-84.5
+Kappl;-52.7
+Kaprun;89.3
+Karlovy Vary;65.1
+Karlsruhe;-20.2
+Kassel;-51.7
+Kastoria;-93.3
+Katschberg;20.0
+Kaunas;40.0
+Kavala;-53.2
+Kemer;50.4
+Kiel;35.9
+Kilkenny;12.6
 Valletta;-32.9
 Ulaanbaatar;68.7
-Chiang Mai;-95.3
-Los Angeles;-43.6
-Ljubljana;-65.9
-Vilnius;86.4
-Edinburgh;18.7
-Toronto;84.0
-Islamabad;9.4
-Zurich;45.0
-Maputo;74.0
-Tirana;-31.1
-Philadelphia;1.1
-Karachi;74.0
-Tirana;64.7
-Dublin;79.4
-Brussels;-4.3
-Ljubljana;-62.6
-Libreville;23.9
-Porto;-10.6
-Riyadh;13.2
-Luanda;-60.1
-Freetown;90.9
-Budapest;89.1
-Austin;-19.3
-Tokyo;-34.6
-Detroit;57.1
-Tehran;-39.9
-Algiers;-45.6
-Tokyo;-45.0
-Stockholm;38.7
-Vientiane;-35.6
-Orlando;-65.5
-Bengaluru;-51.3
-Seoul;-89.9
-Baltimore;-26.0
-Aleppo;-40.1
-Karachi;56.5
-Karachi;29.1
-Guadalajara;84.2
-Kolkata;-55.7
-Vilnius;37.2
-Frankfurt;86.5
-Yerevan;-49.1
-Cairo;57.5
-Doha;-2.6
-Bratislava;-99.5
-Bangkok;-36.8
-London;24.8
-Bratislava;77.3
+Kingston upon Hull;-95.3
+Kitzbühel;-43.6
+Klagenfurt;-65.9
+Klaipėda;86.4
+Koblenz;18.7
+Kolding;84.0
+Komotini;9.4
+Koper;45.0
+Korčula;74.0
+Kos;-31.1
+Košice;1.1
+Kotor;74.0
+Krefeld;64.7
+Kreischberg;79.4
+Krk;-4.3
+Kuşadası;-62.6
+Kutná Hora;23.9
+Kyrenia;-10.6
+La Ciotat;13.2
+La Clusaz;-60.1
+La Grande-Motte;90.9
+La Laguna;89.1
+La Maddalena;-19.3
+La Manga;-34.6
+La Plagne;57.1
+La Rochelle;-39.9
+La Seyne-sur-Mer;-45.6
+La Spezia;-45.0
+La Thuile;38.7
+Laax;-35.6
+Lachtal;-65.5
+Lamezia Terme;-51.3
+Lancaster;-89.9
+Landshut;-26.0
+L'Aquila;-40.1
+Larnaca;56.5
+Las Palmas;29.1
+Latina;84.2
+Lausanne;-55.7
+Le Grau-du-Roi;37.2
+Le Havre;86.5
+Le Lavandou;-49.1
+Le Mans;57.5
+Le Puy-en-Velay;-2.6
+Lecce;-99.5
+Lecco;-36.8
+Lech;24.8
+Leeds;77.3
 Accra;-5.2
-Basel;-59.6
-Ahmedabad;-20.6
-Antwerp;7.9
-Toronto;-92.0
-Beijing;0.8
-Pretoria;87.0
-Kampala;-72.8
+Leeuwarden;-59.6
+Legnano;-20.6
+Leicester;7.9
+Leiden;-92.0
+Leipzig;0.8
+Lemgo;87.0
+Leogang;-72.8
 Cusco;77.4
-Cardiff;-45.0
-Brussels;-77.2
-Lisbon;-24.4
-Winnipeg;-90.2
-Atlanta;67.6
-Manchester;-83.9
-Doha;-8.0
-Cairo;-98.8
-Florence;53.0
-New York City;19.3
-Beirut;96.2
+Les Arcs;-45.0
+Les Deux Alpes;-77.2
+Les Gets;-24.4
+Les Houches;-90.2
+Les Menuires;67.6
+Leuven;-83.9
+Leverkusen;-8.0
+Liberec;-98.8
+Lichfield;53.0
+Liège;19.3
+Lienz;96.2
 Cape Town;23.2
-Alexandria;-31.3
-Mecca;42.2
-Caracas;-71.7
-Maputo;-59.1
-Islamabad;-94.1
+Liepāja;-31.3
+Lille;42.2
+Limassol;-71.7
+Limerick;-59.1
+Limoges;-94.1
 Kyoto;-17.5
-Porto;-64.8
-Osaka;-98.7
-Tijuana;-85.1
-Sao Paulo;-8.4
-Mecca;-60.3
-Yerevan;-69.6
-Yogyakarta;35.4
+Lincoln;-64.8
+Lindos;-98.7
+Linz;-85.1
+Lisburn;-8.4
+Liverpool;-60.3
+Livigno;-69.6
+Livorno;35.4
 Salvador;98.3
-Seville;-59.4
-Antananarivo;-32.0
-Antananarivo;3.3
-Belgrade;22.5
-Cape Town;-75.6
-Banjul;-52.8
-Winnipeg;-11.0
-Brussels;-49.6
-Cusco;-37.2
-Toronto;75.3
-Alexandria;34.5
-Manchester;-66.8
-Hamburg;-30.7
-Belgrade;27.4
-Banjul;50.9
-Salvador;19.8
-Guangzhou;70.4
-Lome;-46.6
-Washington D.C.;88.0
-Dhaka;83.7
+Lloret de Mar;-59.4
+Llucmajor;-32.0
+Loano;3.3
+Locarno;22.5
+Lodi;-75.6
+Lodz;-52.8
+Logroño;-11.0
+Los Cristianos;-49.6
+Lourdes;-37.2
+Loutraki;75.3
+Louvain-la-Neuve;34.5
+Lübeck;-66.8
+Lublin;-30.7
+Lucca;27.4
+Lucerne;50.9
+Lugano;19.8
+Lund;70.4
+Lungau;-46.6
+Luxembourg;88.0
+Maastricht;83.7
 Khartoum;94.5
-Honolulu;97.3
-Djibouti;59.9
-Caracas;39.9
-Vancouver;69.6
+Macerata;97.3
+Madonna di Campiglio;59.9
+Magaluf;39.9
+Magdeburg;69.6
 Baku;-27.2
-Kuala Lumpur;7.9
-Dallas;-46.1
-Chennai;-95.4
-Phoenix;38.3
-Vancouver;20.4
-Kampala;-52.7
-Jeddah;51.7
-Libreville;-2.0
-Shanghai;9.8
-Belgrade;53.2
-Addis Ababa;87.1
-Gaborone;4.3
-Paramaribo;43.1
-Tehran;-61.9
-Birmingham;87.1
-Shanghai;23.3
-Doha;74.7
-Asmara;-96.2
-Abu Dhabi;12.7
-Cancun;59.0
-Phnom Penh;-18.6
-Aleppo;12.5
-Manila;-56.3
-Budapest;-51.5
-Tehran;89.4
-Chennai;-59.2
-Algiers;-44.2
+Mahón;7.9
+Mainz;-46.1
+Makarska;-95.4
+Malaga;38.3
+Malia;20.4
+Malmö;-52.7
+Manacor;51.7
+Mannheim;-2.0
+Manosque;9.8
+Mantua;53.2
+Marbella;87.1
+Maria Alm;4.3
+Maribor;43.1
+Mariehamn;-61.9
+Marmaris;87.1
+Marsala;23.3
+Marseille;74.7
+Martigues;-96.2
+Maspalomas;12.7
+Massa;59.0
+Matera;-18.6
+Mayrhofen;12.5
+Mazara del Vallo;-56.3
+Mechelen;-51.5
+Megève;89.4
+Melilla;-59.2
+Menton;-44.2
 Geneva;-67.2
-Brasilia;-79.2
-Lahore;20.0
-Bangkok;-43.7
-Aleppo;-36.7
-Niamey;-27.0
-Miami;38.8
-Colombo;16.9
-San Jose;39.2
-Riyadh;38.4
-Bangkok;40.7
-Prague;63.9
-Basel;-26.6
-Manchester;-73.1
-Ahmedabad;56.8
-Conakry;91.8
-Manila;23.6
-Doha;-32.4
-Vancouver;36.7
-Havana;-9.0
-Antananarivo;-50.7
-Bengaluru;63.4
+Merano;-79.2
+Meribel;20.0
+Mérida;-43.7
+Messina;-36.7
+Mestre;-27.0
+Metz;38.8
+Middelburg;16.9
+Mijas;39.2
+Millau;38.4
+Modena;40.7
+Modica;63.9
+Moena;-26.6
+Monaco City;-73.1
+Mönchengladbach;56.8
+Mons;91.8
+Monschau;23.6
+Montafon;-32.4
+Monte Carlo;36.7
+Monte Rosa;-9.0
+Montepulciano;-50.7
+Montluçon;63.4
 Bogota;20.0
 Nouakchott;25.0
-Delhi;28.6
-Busan;-84.2
-Kuala Lumpur;60.8
-Hamburg;-31.2
-Brazzaville;32.2
-Osaka;97.6
-Budapest;60.6
-Kathmandu;-71.5
-Porto;-10.1
-Mecca;75.2
-Algiers;-36.5
-Karachi;86.3
-Phoenix;-69.1
-Osaka;-48.7
-Chiang Mai;-51.7
-Agra;53.0
-Gaborone;19.7
-Honolulu;-17.7
-Antananarivo;82.9
-Cusco;73.6
-Belgrade;10.4
-Frankfurt;-60.3
-Ajman;40.0
-Philadelphia;-93.0
-Nice;-71.4
-Sucre;0.5
-Bengaluru;34.8
-Manila;87.2
-Lagos;-85.3
-Lyon;-19.4
-Cartagena;-20.6
-San Francisco;-27.3
-Denver;47.9
-Lisbon;15.7
-Kobe;-35.8
-Cuiaba;-99.2
-Naples;26.7
-Winnipeg;-80.6
-Baltimore;60.1
-Charlotte;48.0
-Medellin;84.3
-Paramaribo;-85.6
-Agra;-27.5
-Recife;-96.7
-Cusco;87.8
+Montpellier;28.6
+Montreux;-84.2
+Monza;60.8
+Moraira;-31.2
+Morzine;32.2
+Mulhouse;97.6
+Münster;60.6
+Murcia;-71.5
+Murter;-10.1
+Mykonos;75.2
+Mytilene;-36.5
+Nafplio;86.3
+Namur;-69.1
+Nancy;-48.7
+Nantes;-51.7
+Narbonne;53.0
+Narva;19.7
+Nassfeld;-17.7
+Naxos;82.9
+Nerja;73.6
+Nevers;10.4
+Newcastle;-60.3
+Newport;40.0
+Newry;-93.0
+Nijmegen;-71.4
+Nîmes;0.5
+Niort;34.8
+Norwich;87.2
+Noto;-85.3
+Nottingham;-19.4
+Novara;-20.6
+Novigrad;-27.3
+Nuoro;47.9
+Nürnberg;15.7
+Nuuk;-35.8
+Nyon;-99.2
+Obergurgl;26.7
+Oberhausen;-80.6
+Obertauern;60.1
+Odense;48.0
+Oia;84.3
+Olbia;-85.6
+Oldenburg;-27.5
+Olomouc;-96.7
+Opatija;87.8
 Nairobi;-86.0
-Brazzaville;-2.2
-Kinshasa;78.4
-A Coruña;48.8
-Mumbai;-62.0
-Bucharest;-53.0
-Santiago;3.4
-Montreal;-42.6
-Brussels;58.7
-Istanbul;30.0
-Nairobi;-60.9
-Fukuoka;-84.0
-Ottawa;52.8
-Toronto;-28.0
-Freetown;-95.9
-Hamburg;-17.2
-Kuala Lumpur;56.7
+Oristano;-2.2
+Orléans;78.4
+Ortisei;48.8
+Osnabrück;-62.0
+Ostrava;-53.0
+Oulu;3.4
+Ourense;-42.6
+Oviedo;58.7
+Oxford;30.0
+Paderborn;-60.9
+Padova;-84.0
+Palanga;52.8
+Palavas-les-Flots;-28.0
+Palermo;-95.9
+Palma de Mallorca;-17.2
+Palma Nova;56.7
 Macau;-94.1
-Osaka;-83.9
-Krakow;62.5
-Orlando;88.9
-Dubai;74.5
-New Orleans;-36.8
-Sarajevo;-69.3
-Ulaanbaatar;21.6
-Phnom Penh;35.7
-Anchorage;-76.6
-Nairobi;98.3
-Baghdad;93.9
-Alexandria;-79.2
-Bengaluru;-53.4
-Al Ain;-2.4
-Miami;-3.0
-New York City;93.2
-Nice;-32.6
-Miami;-38.9
-Stockholm;7.4
-Washington D.C.;-10.1
-Abu Dhabi;-60.3
-Asmara;78.8
-Milan;-47.6
-Pretoria;96.0
-Madrid;-74.7
-San Jose;57.0
-Beijing;8.1
-Tunis;12.1
-Seville;-89.6
-Nicosia;14.8
-New Orleans;-99.8
-Bilbao;-96.8
-Boston;-78.3
-Dakar;46.0
-Sucre;86.3
-Cairo;98.7
-Freetown;94.0
-Chiang Mai;-90.9
-Vienna;46.4
-Vientiane;-56.2
-Bamako;-47.8
-Osaka;57.6
+Pamplona;-83.9
+Paphos;62.5
+Paralia;88.9
+Parikia;74.5
+Parma;-36.8
+Pärnu;-69.3
+Passo del Tonale;21.6
+Passo Rolle;35.7
+Patras;-76.6
+Pau;98.3
+Pavia;93.9
+Peguera;-79.2
+Peniscola;-53.4
+Perast;-2.4
+Périgueux;-3.0
+Perpignan;93.2
+Perros-Guirec;-32.6
+Perth (UK);-38.9
+Perugia;7.4
+Pesaro;-10.1
+Pescara;-60.3
+Pescasseroli;78.8
+Peterborough;-47.6
+Petra;96.0
+Petrovac;-74.7
+Pforzheim;57.0
+Piacenza;8.1
+Piraeus;12.1
+Piran;-89.6
+Pisa;14.8
+Pistoia;-99.8
+Pitztal;-96.8
+Playa Blanca;-78.3
+Playa de las Américas;46.0
+Playa de Muro;86.3
+Plovdiv;98.7
+Plymouth;94.0
+Plzeň;-90.9
+Podgorica;46.4
+Poitiers;-56.2
+Pollença;-47.8
+Ponta Delgada;57.6
 Tallinn;89.2
-Khartoum;4.4
-Porto;42.7
-Bilbao;28.6
-Seoul;-19.6
-Venice;-98.5
-Seattle;-94.8
-Lisbon;44.1
-Quito;-32.4
-Ljubljana;-84.1
-Cancun;-7.6
-Aberdeen;58.1
-Vilnius;25.5
-Almaty;-99.7
-Almaty;84.5
-Tunis;-89.4
-Accra;99.4
-Hong Kong;94.5
-Kigali;38.2
-Cairo;-85.0
-Phoenix;27.7
-Jakarta;-30.4
-Lahore;77.8
-Dhaka;51.4
-Guadalajara;55.4
-Dhaka;-92.4
-San Diego;-17.0
-Dubai;62.1
-Boston;17.6
-A Coruña;-28.8
-Philadelphia;35.8
-Guadalajara;-85.0
-Phnom Penh;27.6
-Madrid;-14.3
-Honolulu;75.8
-San Jose;2.6
-Antwerp;25.7
-Beirut;69.3
-Ho Chi Minh City;18.3
-Accra;-46.4
-Beirut;93.0
-Chiang Mai;85.7
-Dublin;-14.8
-Lyon;55.4
-Winnipeg;77.4
-Frankfurt;5.7
-Zagreb;-90.3
-Chiang Mai;57.1
-Maputo;-88.7
-Ho Chi Minh City;3.3
-Andorra la Vella;-81.0
+Pontevedra;4.4
+Pordenone;42.7
+Poreč;28.6
+Port d'Andratx;-19.6
+Portimão;-98.5
+Porto Cervo;-94.8
+Porto Cristo;44.1
+Porto Torres;-32.4
+Portocolom;-84.1
+Portoferraio;-7.6
+Portofino;58.1
+Portorož;25.5
+Porto-Vecchio;-99.7
+Portsmouth;84.5
+Positano;-89.4
+Potenza;99.4
+Potsdam;94.5
+Poznan;38.2
+Pozzuoli;-85.0
+Praia da Rocha;27.7
+Prato;-30.4
+Preston;77.8
+Pristina;51.4
+Propriano;55.4
+Protaras;-92.4
+Puerto de la Cruz;-17.0
+Puerto Rico de Gran Canaria;62.1
+Pula;17.6
+Quarteira;-28.8
+Quimper;35.8
+Ragusa;-85.0
+Randers;27.6
+Rapallo;-14.3
+Ratingen;75.8
+Ravello;2.6
+Ravenna;25.7
+Regensburg;69.3
+Reggio Calabria;18.3
+Reggio Emilia;-46.4
+Reims;93.0
+Rennes;85.7
+Rethymno;-14.8
+Reus;55.4
+Reutlingen;77.4
+Rhodes;5.7
+Rieti;-90.3
+Rijeka;57.1
+Rimini;-88.7
+Riomaggiore;3.3
+Rocamadour;-81.0
 Yokohama;-0.4
-Brasilia;-94.5
-Los Angeles;27.8
-Washington D.C.;-24.1
-Chennai;-70.2
-Fukuoka;78.6
-Helsinki;12.5
-Yogyakarta;0.4
-Cancun;-49.3
-Bern;37.5
-Winnipeg;-69.5
-Gaborone;39.9
-Edinburgh;-82.2
-Kampala;-20.1
-Chicago;-60.1
-Khartoum;-70.9
-Havana;-69.9
-Paris;64.1
-Osaka;-29.9
-Istanbul;69.0
-Florence;81.2
-Copenhagen;81.4
-Toronto;-68.5
-Brussels;78.2
-Boston;-9.5
+Rodez;-94.5
+Ronda;27.8
+Roskilde;-24.1
+Rostock;-70.2
+Roubaix;78.6
+Rouen;12.5
+Rovaniemi;0.4
+Rovigo;-49.3
+Rovinj;37.5
+Sa Coma;-69.5
+Sa Pobla;39.9
+Saalbach;-82.2
+Saarbrücken;-20.1
+Saas-Fee;-60.1
+Saint-Brieuc;-70.9
+Sainte-Maxime;-69.9
+Saintes-Maries-de-la-Mer;64.1
+Saint-Étienne;-29.9
+Saint-Jean-Cap-Ferrat;69.0
+Saint-Malo;81.2
+Saint-Tropez;81.4
+Salamanca;-68.5
+Salerno;78.2
+Salisbury;-9.5
 Houston;95.6
-Glasgow;95.9
-Chicago;44.1
-Kathmandu;-36.2
-Cancun;-38.3
-Hong Kong;-15.1
-Toronto;83.0
-Maputo;0.5
-Valletta;-86.6
-Guangzhou;-55.2
-Nagoya;69.3
-Chicago;72.6
-Kathmandu;-60.8
-Kinshasa;45.4
-Brazzaville;71.8
-Milan;-3.0
-Athens;51.9
-Jeddah;25.2
-Kolkata;11.0
-Shanghai;-16.3
-Cairo;90.6
-Budapest;85.7
-Boston;-98.4
-Tokyo;-78.1
-Brazzaville;70.8
-Singapore;-39.1
-Charlotte;85.1
-Brasilia;-1.8
-Cardiff;65.3
-Dallas;49.1
-Vilnius;57.9
-Glasgow;77.8
-Harare;-49.9
-A Coruña;98.1
-Gothenburg;70.8
-Mumbai;29.7
-Edinburgh;-80.0
-Munich;79.6
-Taipei;-97.9
-Tunis;67.5
-Austin;-75.2
-Lilongwe;5.0
-Lyon;-68.4
-Lima;27.5
-San Jose;76.3
-Brussels;-63.2
-Warsaw;29.4
-Abu Dhabi;78.9
-Geneva;54.0
-Dakar;-75.7
-Kobe;-28.2
-Almaty;74.7
-Ankara;63.7
-Cochabamba;27.7
-Accra;12.3
-Havana;24.0
-Beirut;99.4
-Riga;88.5
-Rio de Janeiro;-38.4
-Cochabamba;-57.0
-Hanoi;-72.2
-Rotterdam;68.5
-Valencia;-25.1
-Jerusalem;-11.9
-Medellin;81.1
-Boston;-98.3
-Luanda;-63.6
-Djibouti;-89.5
-Algiers;42.0
-Barcelona;-62.6
-Istanbul;62.0
-Rio de Janeiro;-78.0
-Busan;91.8
-Lahore;-8.2
-Calgary;49.8
-Milan;-15.3
-Boston;-45.5
-Abuja;3.6
-Tijuana;91.1
-Aberdeen;-12.3
-Brasilia;-93.4
-Rio de Janeiro;58.3
-Atlanta;-68.3
-Anchorage;-51.8
-Baltimore;69.3
-Charlotte;44.4
-Brasilia;51.1
-Prague;-99.4
-Alexandria;70.1
-Ho Chi Minh City;41.3
-Brussels;-56.7
-Guatemala City;33.4
-Tallinn;99.5
-Kyiv;-28.4
-Stockholm;-53.7
-San Jose;-12.7
+Salou;95.9
+Salzburg;44.1
+San Marino;-36.2
+San Sebastián;-38.3
+Sanremo;-15.1
+Sant Antoni de Portmany;83.0
+Santa Cruz de Tenerife;0.5
+Santa Eulària des Riu;-86.6
+Santa Margherita Ligure;-55.2
+Santa Pola;69.3
+Santa Ponsa;72.6
+Santander;-60.8
+Santanyí;45.4
+Santiago de Compostela;71.8
+S'Arenal;-3.0
+Sarlat-la-Canéda;51.9
+Sassari;25.2
+Saumur;11.0
+Savona;-16.3
+Schaffhausen;90.6
+Schladming;85.7
+Schwerin;-98.4
+Seefeld;-78.1
+Segovia;70.8
+Semmering;-39.1
+Serre Chevalier;85.1
+Sète;-1.8
+Sheffield;65.3
+Šiauliai;49.1
+Šibenik;57.9
+Side;77.8
+Siegen;-49.9
+Siena;98.1
+Sineu;70.8
+Sion;29.7
+Sirmione;-80.0
+Sitges;79.6
+Skiathos;-97.9
+SkiWelt;67.5
+Skopje;-75.2
+Sölden;5.0
+Söll;-68.4
+Soller;27.5
+Solothurn;76.3
+Sondrio;-63.2
+Sopot;29.4
+Sorrento;78.9
+Southampton;54.0
+Sportgastein;-75.7
+St Albans;-28.2
+St. Anton;74.7
+St. Gallen;63.7
+St. Moritz;27.7
+Stavanger;12.3
+Stirling;24.0
+Stoke-on-Trent;99.4
+Strasbourg;88.5
+Stubai;-38.4
+Stuhleck;-57.0
+Stuttgart;-72.2
+Sukhumi;68.5
+Sunderland;-25.1
+Sveti Stefan;-11.9
+Swansea;81.1
+Syracuse;-98.3
+Szczecin;-63.6
+Tampere;-89.5
+Taormina;42.0
+Taranto;-62.6
+Tarifa;62.0
+Tarragona;-78.0
+Tartu;91.8
+Tauplitz;-8.2
+Tavira;49.8
+Teramo;-15.3
+Terni;-45.5
+The Hague;3.6
+Thessaloniki;91.1
+Tignes;-12.3
+Tilburg;-93.4
+Tinos;58.3
+Tivat;-68.3
+Tivoli;-51.8
+Toledo;69.3
+Torre del Greco;44.4
+Torre del Mar;51.1
+Torremolinos;-99.4
+Torrevieja;70.1
+Tórshavn;41.3
+Toruń;-56.7
+Tossa de Mar;33.4
+Toulon;99.5
+Toulouse;-28.4
+Tours;-53.7
+Trani;-12.7

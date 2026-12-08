@@ -71,8 +71,7 @@ func readAndParse(filename string) (map[string]*measurement, error) {
 
 	defer func() {
 		if err := syscall.Munmap(data); err != nil {
-					log.Fatalf("Mmap: %v", err)
-
+			log.Fatalf("Munmap: %v", err)
 		}
 	}()
 
@@ -110,7 +109,7 @@ func readAndParse(filename string) (map[string]*measurement, error) {
 
 	for result := range results {
 		if result.err != nil {
-		return nil, fmt.Errorf("Error in results %v", result.err)
+			return nil, fmt.Errorf("Error in results %v", result.err)
 		}
 
 		mergeCities(cities, result.cities)
@@ -294,4 +293,3 @@ func roundTowardPositive(sum float64, count int64) float64 {
 
 	return math.Ceil(sum / float64(count))
 }
-
