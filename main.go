@@ -32,7 +32,7 @@ func main() {
 
 	for _, city := range cityNames {
 		measurement := fileData[city]
-		fmt.Printf("City: %s, Min: %.1f, Max: %.1f, Avg: %.1f\n", city, float64(measurement.min)/10, float64(measurement.max)/10, roundTowardPositive(float64(measurement.sum), measurement.count))
+		fmt.Printf("City: %s, Min: %.1f, Max: %.1f, Avg: %.1f\n", city, float64(measurement.min)/10, float64(measurement.max)/10, roundTowardPositive(float64(measurement.sum), measurement.count)/10)
 	}
 }
 
@@ -165,8 +165,7 @@ func mergeCities(destination, source map[string]*measurement) {
 	for city, sourceEntry := range source {
 		destinationEntry, exists := destination[city]
 		if !exists {
-			entryCopy := *sourceEntry
-			destination[city] = &entryCopy
+			destination[city] = sourceEntry
 			continue
 		}
 
@@ -183,7 +182,7 @@ func mergeCities(destination, source map[string]*measurement) {
 }
 
 func parseCities(data []byte) (map[string]*measurement, error) {
-	cities := make(map[string]*measurement)
+	cities := make(map[string]*measurement, 1000)
 
 	for len(data) > 0 {
 		lineEnd := bytes.IndexByte(data, '\n')
