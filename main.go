@@ -217,7 +217,7 @@ func parseCities(data []byte) (map[string]*measurement, error) {
 			return nil, fmt.Errorf("invalide temperature for %q: %w", cityBytes, err)
 		}
 
-		processRecord(string(cityBytes), cities, temperature)
+		processRecord(cityBytes, cities, temperature)
 	}
 
 	return cities, nil
@@ -262,16 +262,19 @@ func parseTemperature(data []byte) (float64, error) {
 	return float64(tenths) / 10, nil
 }
 
-func processRecord(city string, cities map[string]*measurement, temperature float64) {
-	entry, exists := cities[city]
+func processRecord(cityBytes []byte, cities map[string]*measurement, temperature float64) {
+	entry, exists := cities[string(cityBytes)]
 	if !exists {
+		city := string(cityBytes)
+
 		entry = &measurement{
 			min:   temperature,
 			max:   temperature,
-			sum:   0,
-			count: 0,
+			sum:   temperature,
+			count: 1,
 		}
 		cities[city] = entry
+		return
 	}
 
 	entry.sum += temperature

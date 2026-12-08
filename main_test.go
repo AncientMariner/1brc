@@ -261,19 +261,19 @@ func Test_readAndParse(t *testing.T) {
 func Test_processRecord(t *testing.T) {
 	tests := []struct {
 		name        string
-		city        string
+		city        []byte
 		cities      map[string]*measurement
 		temperature float64
 	}{
 		{
 			name:        "process record for new city",
-			city:        "New York",
+			city:        []byte("New York"),
 			cities:      make(map[string]*measurement),
 			temperature: 25.3,
 		},
 		{
 			name: "process record for existing city",
-			city: "Madrid",
+			city: []byte("Madrid"),
 			cities: map[string]*measurement{
 				"Madrid": {min: 20.0, max: 20.0, sum: 20.0, count: 1},
 			},
@@ -283,25 +283,25 @@ func Test_processRecord(t *testing.T) {
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			processRecord(tt.city, tt.cities, tt.temperature)
-			if tt.cities[tt.city] == nil {
+			if tt.cities[string(tt.city)] == nil {
 				t.Errorf("processRecord() did not create entry for city %s", tt.city)
 			}
-			if tt.cities[tt.city].count == 1 {
-				if tt.cities[tt.city].min != tt.temperature || tt.cities[tt.city].max != tt.temperature || tt.cities[tt.city].sum != tt.temperature {
+			if tt.cities[string(tt.city)].count == 1 {
+				if tt.cities[string(tt.city)].min != tt.temperature || tt.cities[string(tt.city)].max != tt.temperature || tt.cities[string(tt.city)].sum != tt.temperature {
 					t.Errorf("processRecord() did not set correct values for city %s: got min=%f, max=%f, sum=%f, want min=%f, max=%f, sum=%f",
-						tt.city, tt.cities[tt.city].min, tt.cities[tt.city].max, tt.cities[tt.city].sum,
+						tt.city, tt.cities[string(tt.city)].min, tt.cities[string(tt.city)].max, tt.cities[string(tt.city)].sum,
 						tt.temperature, tt.temperature, tt.temperature)
 				}
 			}
 
-			if tt.cities[tt.city].count > 1 {
-				if tt.cities[tt.city].min > tt.temperature || tt.cities[tt.city].max < tt.temperature {
+			if tt.cities[string(tt.city)].count > 1 {
+				if tt.cities[string(tt.city)].min > tt.temperature || tt.cities[string(tt.city)].max < tt.temperature {
 					t.Errorf("processRecord() did not update min/max correctly for city %s: got min=%f, max=%f, new temperature=%f",
-						tt.city, tt.cities[tt.city].min, tt.cities[tt.city].max, tt.temperature)
+						tt.city, tt.cities[string(tt.city)].min, tt.cities[string(tt.city)].max, tt.temperature)
 				}
-				if tt.cities[tt.city].sum != tt.cities[tt.city].min+tt.cities[tt.city].max {
+				if tt.cities[string(tt.city)].sum != tt.cities[string(tt.city)].min+tt.cities[string(tt.city)].max {
 					t.Errorf("processRecord() did not update sum correctly for city %s: got sum=%f, expected sum=%f",
-						tt.city, tt.cities[tt.city].sum, tt.cities[tt.city].min+tt.cities[tt.city].max)
+						tt.city, tt.cities[string(tt.city)].sum, tt.cities[string(tt.city)].min+tt.cities[string(tt.city)].max)
 				}
 			}
 
