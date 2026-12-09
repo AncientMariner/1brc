@@ -25,3 +25,25 @@ Command to add file content to the same file:
 ```sh
 cp weather_stations1000000000.csv weather_stations1000000000.csv.tmp && cat weather_stations1000000000.csv.tmp >> weather_stations1000000000.csv && rm weather_stations1000000000.csv.tmp
 ```
+Other benchmarks:
+
+```sh
+
+go test -run '^$' -bench BenchmarkReadAndParse \
+  -benchmem -cpu=1 -benchtime=5s -count=10 > before.txt
+
+go test -run '^$' -bench BenchmarkReadAndParse \
+  -benchmem -cpu=1 -benchtime=5s -count=10 > after.txt
+
+
+benchstat before.txt after.txt
+
+go test -run '^$' -bench BenchmarkReadAndParse \
+  -benchtime=1x -cpuprofile cpu.prof -memprofile mem.prof
+
+go test -run '^$' -bench BenchmarkReadAndParse \
+  -benchmem -benchtime=5s -cpu=1 -count=5
+
+go tool pprof -top -cum cpu.prof
+go tool pprof -top -cum mem.prof
+```
