@@ -104,7 +104,7 @@ func readAndParse(filename string) (map[string]*measurement, error) {
 		close(results)
 	}()
 
-	cities := make(map[string]*measurement)
+	cities := make(map[string]*measurement, 1000)
 
 	for result := range results {
 		if result.err != nil {
